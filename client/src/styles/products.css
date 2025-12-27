@@ -15,6 +15,12 @@
   box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
 }
 
+@media (hover: hover) and (pointer: fine) {
+  .zoom-desktop:hover {
+    transform: scale(1.8);
+  }
+}
+
 @media (max-width: 768px) {
   .carta-container {
     margin-top: 20px;
